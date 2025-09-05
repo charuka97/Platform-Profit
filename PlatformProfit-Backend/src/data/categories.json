@@ -1,0 +1,281 @@
+[
+  {
+    "name": "Arts & Crafts",
+    "subs": [
+      "Beading & Jewelry Making",
+      "Crafting",
+      "Fabric",
+      "Fabric Decorating",
+      "Gift Wrapping Supplies",
+      "Knitting & Crochet",
+      "Model & Hobby Building",
+      "Needlework",
+      "Organization,Storage & Transport",
+      "Painting, Drawing & Art Supplies",
+      "Party Decorations & Supplies",
+      "Printmaking",
+      "Scrapbooking & Stamping",
+      "Sewing"
+    ]
+  },
+  {
+    "name": "Automotive",
+    "subs": [
+      "Car Care",
+      "Car Electronics & Accessories",
+      "Exterior Accessories",
+      "Interior Accessories",
+      "Lights & Lighting Accessories",
+      "Motorcycle & Powersports",
+      "Oils & Fluids",
+      "Paint & Paint Supplies",
+      "Performance Parts & Accessories",
+      "Replacement Parts",
+      "RV Parts & Accessories",
+      "Tires & Wheels",
+      "Tools & Equipment",
+      "Automotive Enthusiast Merchandise",
+      "Heavy Duty & Commercial Vehicle Equipment"
+    ]
+  },
+  {
+    "name": "Baby",
+    "subs": [
+      "Activity & Entertainment",
+      "Apparel & Accessories",
+      "Baby & Toddler Toys",
+      "Baby Care",
+      "Baby Stationery",
+      "Car Seats & Accessories",
+      "Diapering",
+      "Feeding",
+      "Gifts",
+      "Nursery",
+      "Potty Training",
+      "Pregnancy & Maternity",
+      "Safety",
+      "Strollers & Accessories",
+      "Travel Gear"
+    ]
+  },
+  {
+    "name": "Beauty & Personal Care",
+    "subs": [
+      "Makeup",
+      "Skin Care",
+      "Hair Care",
+      "Fragrance",
+      "Foot,Hand & Nail Care",
+      "Tools & Accessories",
+      "Shave & Hair Removal",
+      "Personal Care",
+      "Salon & Spa Equipment"
+    ]
+  },
+  {
+    "name": "Books",
+    "subs": [
+      "Arts & Photography",
+      "Biographies & Memoirs",
+      "Business & Money",
+      "Calendars",
+      "Children's Books",
+      "Christian Books & Bibles",
+      "Comics & Graphic Novels",
+      "Computer & Technology",
+      "Cookbooks,Food & Wine",
+      "Crafts,Hobbies & Home",
+      "Education & Teaching",
+      "Engineering & Transportation",
+      "Health Fitness & Dieting",
+      "History",
+      "Humor & Entertainment",
+      "Law",
+      "LGBTQ+Books",
+      "Literature & Fiction",
+      "Medical Books",
+      "Mystery,Thriller & Suspense",
+      "Parenting & Relationships",
+      "Politics & Social Sciences",
+      "Reference",
+      "Religion & Spirituality",
+      "Romance",
+      "Science & Math",
+      "Science Fiction & Fantasy",
+      "Self-Help",
+      "Sports & Outdoors",
+      "Teen & Young Adult",
+      "Test Preparation",
+      "Travel"
+    ]
+  },
+  {
+    "name": "Computers",
+    "subs": [
+      "Computer Accessories & Peripherals",
+      "Computer Components",
+      "Computers & Tablets",
+      "Data Storage",
+      "Laptop Accessories",
+      "Monitors",
+      "Networking Products",
+      "Servers",
+      "Tablet Accessories",
+      "Tablet Replacement Parts"
+    ]
+  },
+  {
+    "name": "Electronics",
+    "subs": [
+      "Accessories & Supplies",
+      "Camera & Photo",
+      "Car & Vehicle Electronics",
+      "Cell Phones & Accessories",
+      "Computers & Accessories",
+      "Electronic Protection Plans",
+      "GPS,Finders Accessories",
+      "Home Audio",
+      "Office Electronics",
+      "Protable Audio & Video",
+      "Security & Surveillance",
+      "Service Plans",
+      "Television & Video",
+      "Video Game Consoles & Accessories",
+      "Video Projectors",
+      "Wearable Technology",
+      "eBook Readers & Accessories",
+      "Headphones,Earbuds & Accessories",
+      "Household Batteries,Chargers & Accessories",
+      "Power Accessories",
+      "Tablets"
+    ]
+  },
+  {
+    "name": "Health & Household",
+    "subs": [
+      "Baby & Child Care",
+      "Health Care",
+      "Household Supplies",
+      "Medical Supplies & Equipments",
+      "Oral Care",
+      "Sexual Wellness",
+      "Stationery & Gift Wrapping Supplies",
+      "Vision",
+      "Diet & Sports Nutrition",
+      "Wellness & Relaxation",
+      "Vitamins,Minerals & Supplements",
+      "Funeral",
+      "Personal Care"
+    ]
+  },
+  {
+    "name": "Industrial & Scientific",
+    "subs": [
+      "Abrasive & Finishing Products",
+      "Additive Manufacturing Products",
+      "Adhesives,Sealants & Lubricants",
+      "Commercial Door Products",
+      "Commercial Lighting",
+      "Cutting Tools",
+      "Digital Signage",
+      "Fasteners",
+      "Filtration",
+      "Food Service Equipment & Supplies",
+      "Hydraulics,Pneumatics & Plumbing",
+      "Industrial Electrical",
+      "Industrial Hardware",
+      "Janitorial & Sanitation Supplies",
+      "Lab & Scientific Products",
+      "Material Handling Products",
+      "Occupational Health & Safety Products",
+      "Packaging & Shipping Supplies",
+      "Power & Hand Tools",
+      "Power Transmission Products",
+      "Professional Dental Supplies",
+      "Professional Medical Supplies",
+      "Raw Materials",
+      "Retail Store Fixtures & Equipment",
+      "Robotics",
+      "Science Education",
+      "Test,Measure & Inspect"
+    ]
+  },
+  {
+    "name": "Movies & Television",
+    "subs": ["Movies", "TV Shows"]
+  },
+  {
+    "name": "Pet Supplies",
+    "subs": [
+        "Dogs",
+        "Cats",
+        "Fish & Aquatic Pets",
+        "Birds",
+        "Horses",
+        "Reptiles & Amphibians",
+        "Small Animals"
+    ]
+  },
+  {
+    "name": "Software",
+    "subs": [
+        "Accounting & Finance",
+        "Antivirus & Security",
+        "Business & Office",
+        "Children's",
+        "Education & Reference",
+        "Lifestyle & Hobbies",
+        "Music",
+        "Networking & Servers",
+        "Operating Systems",
+        "Photography & Graphic Design",
+        "Programming & Web Development",
+        "Tax Preparation",
+        "Utilities",
+        "Video"
+    ]
+  },
+  {
+    "name": "Sports & Outdoors",
+    "subs": [
+        "Outdoor Recreation",
+        "Fan Shop",
+        "Clothing",
+        "Exercise & Fitness",
+        "Hunting & Fishing",
+        "Memorabilia Display & Storage",
+        "Sports",
+        "Sports & Outdoor Recreation Accessories",
+        "Sports Medicine"
+    ]
+  },
+  {
+    "name": "Tools & Home Improvement",
+    "subs": [
+        "Tools & Home Improvement"
+    ]
+  },
+  {
+    "name": "Toys & Games",
+    "subs": [
+        "Toys & Games",
+        "Sports & Outdoor Play"
+    ]
+  },
+  {
+    "name": "Video Games",
+    "subs": [
+        "PlayStation 5",
+        "PlayStation 4",
+        "Xbox Series X & S",
+        "Xbox One",
+        "Nintendo Switch",
+        "PC",
+        "Mac",
+        "Legacy Systems",
+        "Online Game Services",
+        "Handheld Game System",
+        "Virtual Reality"
+    ]
+  }
+]

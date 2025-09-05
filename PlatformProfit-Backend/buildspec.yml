@@ -1,0 +1,21 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: latest
+    commands:
+      - export NODE_OPTIONS="--max-old-space-size=4096"
+      - npm install -g typescript
+      - npm install
+  build:
+    commands:
+      - tsc
+
+artifacts:
+  files:
+    - package.json
+    - package-lock.json
+    - 'build/**/*'
+    - 'public/**/*'
+    - '.platform/**/*'

@@ -1,0 +1,2 @@
+OPERATIONAL_DASHBOARD_URL = "http://localhost:3000"
+API_PREFIX = "/api/v1"
